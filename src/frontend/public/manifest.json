@@ -1,0 +1,16 @@
+{
+  "name": "GrocerTrack",
+  "short_name": "GrocerTrack",
+  "description": "Grocery store inventory and purchase tracking",
+  "theme_color": "#2FA35A",
+  "background_color": "#EAF5EF",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
